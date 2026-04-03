@@ -1,0 +1,19 @@
+body{
+    background-color: aqua;
+}
+div{
+    background-color: burlywood;
+}
+h1, h2{
+    color:white;
+    font-weight: 300;
+    font-style: italic;
+}
+.font{
+    color:white;
+    font-weight: 700;
+    font-size:40px;
+}
+#para{
+    background-color: chartreuse;
+}

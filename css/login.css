@@ -1,0 +1,39 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background-color: 
+#4CC796;
+}
+.formDiv{
+    width:30%;
+    margin:15% auto;
+    background-color:white;
+    padding: 30px;
+}
+h1, p{
+    text-align: center;
+    margin-bottom: 20px;
+}
+h1{
+    text-transform: uppercase;
+}
+input{
+    display: block;
+    width:100%;
+    padding:5px;
+    margin-bottom: 10px;
+    border:none;
+    background-color: #E3E3E3;
+}
+.submitBtn{
+    background-color: rgb(79, 168, 100);
+    text-transform: uppercase;
+    color:white;
+}
+a{
+    text-decoration: none;
+    color:green;
+}

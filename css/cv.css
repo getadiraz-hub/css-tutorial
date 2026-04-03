@@ -1,0 +1,19 @@
+img{
+    width:70%;
+}
+.aside{
+    font-style: italic;
+    width:70%;
+}
+h1,h2{
+    color:red;
+}
+td{
+    text-align: left;
+}
+.article{
+    width:80%;
+}
+.tableHead{
+    background-color:rgb(197, 195, 195);
+}
